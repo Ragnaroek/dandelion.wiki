@@ -1,3 +1,3 @@
 Table of Content
 
-[[Updating the Environment|env_update]]
+[[Updating the Environment|Environment Update]]
