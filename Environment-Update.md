@@ -12,7 +12,7 @@ Update the Eclipse plugin
 * Install Eclipse with the PDE environment tools (Plugin-Development Environment)
 * Import all the Eclipse projects from the dandelion repo into your Eclipse workspace
 * Copy the SBCL environment binary to the respective plugin folder (PluginEnvironmentSBCLWin32x86 for Windows)
-* Update the executable path string in the file `/PluginEnvironmentSBCLWin32x86/src/de/defmacro/dandelion/env/sbcl/win32/x86/Configuration.java*`
+* Update the executable path string in the file `/PluginEnvironmentSBCLWin32x86/src/de/defmacro/dandelion/env/sbcl/win32/x86/Configuration.java`
 * Update the version string in `/PluginEnvironmentSBCLWin32x86/plugin.xml`
 * Update the corresponding Eclipse feature `/DandelionSBCLFeatureWin32x86/feature.xml`
     * Update the version in the `Overview` tab
