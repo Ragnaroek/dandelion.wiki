@@ -15,5 +15,12 @@ Update the Eclipse plugin
 * Update the executable path string in the file `/PluginEnvironmentSBCLWin32x86/src/de/defmacro/dandelion/env/sbcl/win32/x86/Configuration.java*`
 * Update the version string in `/PluginEnvironmentSBCLWin32x86/plugin.xml`
 * Update the corresponding Eclipse feature `/DandelionSBCLFeatureWin32x86/feature.xml`
-** Update the version in the `Overview` tab
-** Update the version in the `Included Plug-ins` tab (the project cannot be compiled otherwise)
+    * Update the version in the `Overview` tab
+    * Update the version in the `Included Plug-ins` tab (the project cannot be compiled otherwise)
+* Delete the folders `features/`, `plugins/` and files `artifacts.jar`, `content.jar` from the `Update_Site` project
+* Open the file `/Update_Site/site.xml` and hit `Build All`
+
+Publish changes
+* Make a PR for the changes in the dandelion repository
+* Clone the `gh-pages` branch from the dandelion repository and make a PR with the updated update site (copy over all files from the `Update_Site` build.
+* If the PR in the `gh-pages` is accepted the update will be live to all plugin users!
