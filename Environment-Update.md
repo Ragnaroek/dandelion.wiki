@@ -22,5 +22,5 @@ Update the Eclipse plugin
 
 Publish changes
 * Make a PR for the changes in the dandelion repository
-* Clone the `gh-pages` branch from the dandelion repository and make a PR with the updated update site (copy over all files from the `Update_Site` build.
+* Clone the `gh-pages` branch from the dandelion repository and make a PR with the updated update site (copy over all files from the `Update_Site` build).
 * If the PR in the `gh-pages` is accepted the update will be live to all plugin users!
